@@ -181,7 +181,18 @@
   const MS = Object.assign({ big: false, x: null, y: null }, ls.get("gdrive.mini") || {});
   const saveMS = () => ls.set("gdrive.mini", { big: MS.big, x: MS.x, y: MS.y });
   const baseW = () => innerWidth <= 900 ? Math.min(300, innerWidth * 0.62) : Math.min(340, innerWidth * 0.46);
+  const phone = () => innerWidth <= 600;
+  const undock = () => { MB.classList.remove("dock"); document.body.style.paddingTop = ""; };
   function layout() {
+    // 폰에서 키우면 화면 위쪽에 붙이고, 내용은 그 아래에서 읽게 함 (레슨을 덮지 않음)
+    if (MS.big && phone() && !MB.hidden) {
+      MB.classList.remove("free"); MB.classList.add("dock");
+      MB.style.width = MB.style.left = MB.style.top = "";
+      const b = MB.querySelector("[data-lv-size]"); b.textContent = "1×"; b.title = b.ariaLabel = "원래 크기로";
+      document.body.style.paddingTop = MB.offsetHeight + "px";
+      return;
+    }
+    undock();
     const w = MS.big ? Math.min(baseW() * 2, innerWidth - 24) : baseW();
     MB.style.width = Math.round(w) + "px";
     const sb = MB.querySelector("[data-lv-size]");
@@ -204,7 +215,7 @@
   MB.querySelector("[data-lv-size]").onclick = () => {
     const r = MB.getBoundingClientRect();
     MS.big = !MS.big;
-    if (MS.x != null) { // 오른쪽·아래 끝을 기준으로 커지게 (화면 밖으로 밀려나지 않게)
+    if (MS.x != null && !phone()) { // 오른쪽·아래 끝을 기준으로 커지게 (화면 밖으로 밀려나지 않게)
       const w2 = MS.big ? Math.min(baseW() * 2, innerWidth - 24) : baseW();
       MS.x = r.right - w2; MS.y = r.bottom - (w2 * 0.75 + (r.height - r.width * 0.75));
     }
@@ -212,7 +223,7 @@
   };
   addEventListener("resize", () => { if (!MB.hidden) layout(); });
   function closeMini(stop) {
-    MB.hidden = true;
+    MB.hidden = true; undock();
     if (stop && CUR) { try { CUR.v.pause(); } catch (e) {} CUR.v.remove(); URL.revokeObjectURL(CUR.url); CUR = null; }
   }
   MB.querySelector("[data-lv-big]").onclick = () => { if (CUR) go(CUR.route); };
@@ -221,7 +232,7 @@
   (function drag() {
     const bar = MB.querySelector(".lv-mini-bar"); let st = null;
     bar.addEventListener("pointerdown", e => {
-      if (e.target.closest("button")) return;
+      if (e.target.closest("button") || MB.classList.contains("dock")) return;
       const r = MB.getBoundingClientRect();
       st = { dx: e.clientX - r.left, dy: e.clientY - r.top };
       bar.setPointerCapture(e.pointerId); MB.classList.add("drag", "free");
@@ -291,6 +302,7 @@
 .lv-get p{margin:0;max-width:560px;color:var(--ink-2);font-size:.9375rem;line-height:1.6}
 .lv-err{color:#d6455d !important}
 .lv-prog{width:100%;max-width:420px;display:grid;gap:6px}
+.lv-prog[hidden]{display:none}
 .lv-prog>div{height:10px;border-radius:10px;background:var(--line);overflow:hidden}
 .lv-prog i{display:block;height:100%;width:0;background:var(--cobalt,#3355ff);border-radius:10px;transition:width .3s}
 .lv-prog span{font-size:.8125rem;color:var(--muted)}
@@ -299,6 +311,10 @@
 .lv-badge{font-size:.75rem;font-weight:700;color:var(--muted)}
 .lv-mini{position:fixed;z-index:1000;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));background:#000;border-radius:14px;overflow:hidden;box-shadow:0 14px 40px rgba(10,12,30,.4)}
 .lv-mini.free{right:auto;bottom:auto}
+.lv-mini.dock:not(.free){left:0;right:0;top:0;bottom:auto;border-radius:0;padding-top:env(safe-area-inset-top)}
+.lv-mini.dock .lv-mini-bar{cursor:default}
+.lv-mini.dock .lv-grip{display:none}
+.lv-mini.dock video{aspect-ratio:auto;height:30vh;object-fit:contain}
 .lv-mini.drag{opacity:.88;box-shadow:0 20px 50px rgba(10,12,30,.5)}
 .lv-mini-bar{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 8px;background:#14172e;color:#fff;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none}
 .lv-mini.drag .lv-mini-bar{cursor:grabbing}
