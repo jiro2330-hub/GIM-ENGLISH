@@ -551,6 +551,16 @@ input.free{font-size:1.1875rem}
 .hintline span{font-size:1rem}
 @media (max-width:720px){ .s-q{font-size:1.1875rem} }
 @media (max-width:600px){ .shell{grid-template-columns:minmax(0,1fr)} .form-table td{font-size:.9375rem;padding-right:8px} .form-table td:first-child{font-size:.875rem} .form-table th{padding-right:8px} .form-table th:first-child{width:auto} }
+/* '요즘 영어' 메모 */
+.un{background:var(--cobalt-soft);border-radius:18px;padding:16px 18px;margin-top:14px}
+.un-tag{display:inline-flex;background:var(--marker);color:var(--marker-ink);border-radius:999px;padding:3px 12px;font-size:.8125rem;font-weight:800}
+.un h4{margin:8px 0 4px;font-size:1.0625rem;font-weight:800}
+.un p{margin:0 0 10px;color:var(--ink-2);font-size:.9375rem;max-width:40em}
+.un .exs li:hover{background:none}
+.un .ko{color:var(--ink-2)}
+.un .un-exam{margin:10px 0 0;color:var(--ink)}
+.un .un-src{margin:10px 0 0;font-size:.8125rem}
+.un-src a{color:inherit;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -570,6 +580,7 @@ input.free{font-size:1.1875rem}
 
 <script src="data/catalog.js"></script>
 <script src="data/manifest.js"></script>
+<script src="data/usage_notes.js"></script>
 <script src="data/lectures.js"></script>
 <script src="data/drive.js"></script>
 <script src="data/placement.js"></script>
@@ -1251,6 +1262,13 @@ function viewUnit(n, sub){
   $app.querySelectorAll("[data-sub]").forEach(b => b.onclick = () => go(`unit/${n}/${b.dataset.sub}`));
   if(sub === "lesson") bindLesson(n); else if(sub === "video") bindPlayer(n); else if(sub === "list") bindExercises(n); else bindPractice(n);
 }
+// '요즘 영어' 메모: data/usage_notes.js 의 at 이 설명 제목과 같은 곳 바로 아래에 보여 줌
+function usageHTML(n, h){
+  return ((window.USAGE_NOTES || {})[n] || []).filter(x => x.at === h).map(x => `<aside class="un" aria-label="요즘 영어"><span class="un-tag">요즘 영어</span>
+    <h4>${esc(x.title)}</h4><p>${esc(x.body)}</p><ul class="exs">${x.ex.map(([en, ko]) => exRow(en, ko)).join("")}</ul>
+    ${x.exam ? `<p class="un-exam"><b>시험·글:</b> ${esc(x.exam)}</p>` : ""}
+    <p class="un-src">참고: ${x.src.map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join(", ")} · ${esc(x.checked.replace(/-/g, "."))} 확인</p></aside>`).join("");
+}
 function lessonHTML(u){
   const f = u.form;
   let h = `<section class="card"><table class="form-table"><thead><tr>${f.head.map(x => `<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>
@@ -1270,7 +1288,7 @@ function lessonHTML(u){
     for(const [en, ko] of p.ex) h += exRow(en, ko);
     h += `</ul>`;
     if(p.vs) h += p.vs.map(([no, yes]) => `<div class="vs"><div class="no"><span class="sym">✗</span>${esc(no)}</div><div class="yes"><span class="sym">✓</span>${esc(yes)}</div></div>`).join("");
-    h += `</div>`;
+    h += usageHTML(u.num, p.h) + `</div>`;
   }
   h += `</section>`;
   if(u.traps) h += `<section class="traps"><h2>자주 하는 실수</h2><ul>${u.traps.map(t => `<li>${esc(t)}</li>`).join("")}</ul></section>`;
