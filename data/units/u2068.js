@@ -54,7 +54,7 @@ window.UNITS[2068] = {
       ],
       [
         "right, wrong, true",
-        "completely, totally, absolutely, quite (영국식 '완전히')"
+        "completely, totally, absolutely, quite ('완전히')"
       ],
       [
         "married, pregnant, American",
