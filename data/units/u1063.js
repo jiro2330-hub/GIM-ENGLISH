@@ -234,7 +234,7 @@ window.UNITS[1063] = {
       "items": [
         {
           "n": 1,
-          "q": "___ and my wife live in Denver. (I / me)",
+          "q": "My wife and ___ live in Denver. (I / me)",
           "a": [
             "I"
           ]

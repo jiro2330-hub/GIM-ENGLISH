@@ -3,6 +3,71 @@
 // book: 교재 방식(화면에는 안 나옴, 검수용)  exam: 시험·격식 있는 글에서 지킬 것
 // src: 직접 열어 확인한 출처  checked: 확인한 날짜
 window.USAGE_NOTES = {
+  // 중급
+  7: [{
+    at: "just · already · yet",
+    book: "just, already, yet은 현재완료와 쓴다. I didn't finish it yet은 틀리다.",
+    title: "미국 회화에서는 Did you eat yet?도 써요",
+    body: "미국인은 말할 때 just, already, yet을 과거형과 함께 쓰기도 해요. 현재완료도 미국에서 그대로 통하니, 과거형은 들었을 때 알아들으면 충분해요.",
+    ex: [["**Did** you **eat** yet?", "밥 먹었어? (= Have you eaten yet?)"], ["I already **paid**.", "나 벌써 냈어. (= I've already paid.)"]],
+    exam: "시험과 이 앱의 문제에서는 배운 대로 현재완료를 쓰세요. 아래 I didn't finish it yet에 ✗가 붙은 것도 이 기준이에요.",
+    src: [
+      { t: "Cambridge Dictionary 블로그, 현재완료와 과거형", u: "https://dictionaryblog.cambridge.org/2014/04/09/present-perfect-or-past-simple/" }
+    ],
+    checked: "2026-12-25"
+  }],
+  32: [{
+    at: "mustn't: 하면 안 돼",
+    book: "금지는 mustn't로 말한다.",
+    title: "미국에서는 mustn't를 잘 안 써요",
+    body: "mustn't는 주로 영국에서 쓰고, 미국에서는 잘 안 써요. 규칙상 안 된다고 말할 때는 can't를 쓰면 돼요. 줄이지 않은 must not은 말보다 규정이나 안내문 같은 글에 나와요.",
+    ex: [["You **can't** park here.", "여기 주차하면 안 돼요."], ["Visitors **must not** enter this area.", "방문객은 이 구역에 들어올 수 없습니다. (안내문)"]],
+    exam: "이 과 문제에서는 mustn't나 must not을 쓰세요. don't have to(안 해도 돼)와 헷갈리지 않는 것이 중요해요.",
+    src: [
+      { t: "Oxford Learner's Dictionaries, must", u: "https://www.oxfordlearnersdictionaries.com/definition/english/must?q=must" },
+      { t: "San Jacinto College 영어 교재, must not", u: "https://human.libretexts.org/Courses/San_Jacinto_College/ESOL_0382_-_Intermediate_Grammar_(Marceau)/06%3A_Modal_Verbs/6.11%3A_Should_not_Must_not_Don%27t_Have_to" },
+      { t: "British Council, 허락과 의무", u: "https://learnenglish.britishcouncil.org/grammar/intermediate-to-upper-intermediate/modals-permission-and-obligation" }
+    ],
+    checked: "2026-12-25"
+  }],
+  79: [{
+    at: "news, 학문, 금액은 단수",
+    book: "data는 다루지 않는다.",
+    title: "data는 보통 단수로 써요",
+    body: "data는 원래 복수형이지만, 요즘 글에서는 대부분 information처럼 단수로 써요. 과학 논문이나 전문 보고서, 일부 격식 있는 글에서는 복수로 써요. 컴퓨터 분야에서는 보통 단수예요.",
+    ex: [["The **data is** clear.", "데이터를 보면 분명해요."], ["These **data are** from last year.", "이 자료는 작년 것입니다. (논문·보고서)"]],
+    exam: "시험에서는 these data처럼 복수임을 보여 주는 말이 있으면 복수 동사를 고르세요. 보고서에서는 기관의 양식을 따르고, 한 문서 안에서는 하나로 통일하세요.",
+    src: [
+      { t: "Merriam-Webster, data는 단수일까 복수일까", u: "https://merriam-webster.com/grammar/is-data-singular-or-plural" }
+    ],
+    checked: "2026-12-25"
+  }],
+  104: [{
+    at: "quite / pretty: 꽤",
+    book: "quite는 '꽤', fairly보다 조금 센 정도이다.",
+    title: "미국의 quite는 '아주'에 가까워요",
+    body: "quite good은 영국에서는 '꽤 괜찮은' 정도로 들릴 수 있지만, 미국에서는 보통 '아주 좋은'이라는 뜻이에요. '꽤'라고 할 때 미국 회화에서는 pretty를 쓰면 돼요. rather는 미국에서 덜 써요. quite right, not quite ready의 '완전히'는 미국에서도 같아요.",
+    ex: [["The food was **quite** good.", "음식이 아주 좋았어. (미국)"], ["The food was **pretty** good.", "음식이 꽤 괜찮았어."]],
+    exam: "이 과 문제에서는 배운 구별대로 고르세요.",
+    src: [
+      { t: "Oxford Learner's Dictionaries, quite", u: "https://www.oxfordlearnersdictionaries.com/definition/english/quite" },
+      { t: "Merriam-Webster, quite", u: "https://www.merriam-webster.com/simple/quite" }
+    ],
+    checked: "2026-12-25"
+  }],
+  141: [{
+    at: "관계: get on with",
+    book: "사람과 잘 지내다는 get on with.",
+    title: "미국에서는 get along with라고 해요",
+    body: "'잘 지내다'라는 뜻의 get on with는 영국 표현이에요. 미국에서는 get along with를 써요.",
+    ex: [["I **get along** well **with** my coworkers.", "동료들과 잘 지내요."], ["Do you two **get along**?", "너희 둘은 잘 지내?"]],
+    exam: "빈칸 문제는 보기나 괄호에 나온 get on을 쓰세요. 직접 쓰는 문제와 실제 대화에서는 get along with를 쓰면 돼요.",
+    src: [
+      { t: "Cambridge Dictionary 블로그, get 구동사", u: "https://dictionaryblog.cambridge.org/2014/10/08/just-get-on-with-it-phrasal-verbs-with-get/" }
+    ],
+    checked: "2026-12-25"
+  }],
+  // 기초
   1008: [{
     at: "진행형으로 잘 안 쓰는 동사",
     book: "love는 진행형으로 쓰지 않고, 광고의 I'm loving it은 일부러 규칙을 깬 표현이다.",
@@ -106,3 +171,12 @@ window.USAGE_NOTES = {
     checked: "2026-12-25"
   }]
 };
+
+// 기초 메모를 같은 내용의 중급 과에도 보여 줌: [중급 유닛, 기초 유닛, 붙일 설명 제목, 바꿀 내용]
+[
+  [4, 1008, "상태동사는 현재형", { title: "I'm loving …은 말할 때 쓰기도 해요" }],
+  [47, 1051, "시제를 한 칸 뒤로", { body: "편한 대화에서는 be like 뒤에 그때의 말이나 느낌을 대사처럼 붙이는 일이 많아요. 대사처럼 말하니 그 안의 시제는 옮기지 않아요. 꼭 그 말을 그대로 했다는 뜻은 아니에요. said로 전할 때는 이 과에서 배운 시제 규칙을 따르세요." }],
+  [52, 1042, "기본: 반대로 붙이기", { body: "isn't it?, don't you? 같은 꼬리질문은 미국에서도 쓰지만, 영국보다는 훨씬 덜 써요. 확인만 할 때는 문장 끝에 right?를 붙이면 돼요. 앞이 긍정이든 부정이든 모양이 같아서 쉬워요. Let's …나 부탁하는 문장에는 쓰지 않아요." }],
+  [91, 1080, "every: 빠짐없이 전부", { title: "every …를 다시 가리킬 때는 their", ex: [["Every student has **their** own locker.", "학생마다 자기 사물함이 있어."], ["Everyone brought **their** own lunch.", "다들 자기 점심을 싸 왔어."]] }],
+  [100, 1087, "동사를 꾸밀 땐 부사", { exam: "이 과 문제와 시험, 격식 있는 글에서는 safely, slowly를 쓰세요. careful, quiet 같은 말은 말할 때도 carefully, quietly로 쓰세요." }]
+].forEach(([n, from, at, more]) => { window.USAGE_NOTES[n] = [{ ...window.USAGE_NOTES[from][0], at, ...more }]; });
