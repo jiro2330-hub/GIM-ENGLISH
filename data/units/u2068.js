@@ -28,7 +28,7 @@ window.UNITS[2068] = {
       {
         "label": "quite 주의",
         "boxes": [
-          "quite good (꽤)",
+          "quite good (아주)",
           "quite right (완전히)"
         ],
         "hi": [
@@ -62,7 +62,7 @@ window.UNITS[2068] = {
       ],
       [
         "quite (미국)",
-        "꽤, 상당히 = pretty: quite good / pretty good"
+        "보통 '아주'에 가까움: quite good = 아주 좋은 ('꽤'는 pretty: pretty good)"
       ],
       [
         "fairly / rather",
