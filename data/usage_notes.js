@@ -16,6 +16,18 @@ window.USAGE_NOTES = {
     ],
     checked: "2026-12-24"
   }],
+  1035: [{
+    at: "I'd like … = I want의 공손한 말",
+    book: "주문은 I'd like …로 한다.",
+    title: "카운터에서는 Can I get …?으로도 주문해요",
+    body: "음식이나 음료를 주문할 때는 Can I get …?이나 I'll have …도 자연스러워요. 끝에 please를 붙이면 공손하게 들려요.",
+    ex: [["**Can I get** a small latte, please?", "작은 라떼 한 잔 주세요."], ["**I'll have** an iced tea, please.", "아이스티 주세요."]],
+    exam: "이 과 문제에서는 배운 대로 I'd like …를 쓰세요.",
+    src: [
+      { t: "VOA Learning English, 미국 식당에서 주문하기", u: "https://learningenglish.voanews.com/a/how-to-order-at-an-american-restaurant/4745533.html" }
+    ],
+    checked: "2026-12-25"
+  }],
   1038: [{
     at: "There is + 단수 / There are + 복수",
     book: "복수 명사 앞에는 There are를 쓴다.",
@@ -29,6 +41,44 @@ window.USAGE_NOTES = {
     ],
     checked: "2026-12-24"
   }],
+  1042: [{
+    at: "부가의문문: 긍정 → 부정 꼬리",
+    book: "확인할 때 …, isn't it? / don't you?처럼 꼬리를 문장에 맞춘다.",
+    title: "미국에서는 끝에 right?만 붙이기도 해요",
+    body: "isn't it?, don't you? 같은 꼬리질문은 미국에서도 쓰지만, 영국보다는 훨씬 덜 써요. 확인만 할 때는 문장 끝에 right?를 붙이면 돼요. 앞 문장이 무엇이든 모양이 같아서 쉬워요.",
+    ex: [["You're new here, **right**?", "여기 새로 오셨죠?"], ["You don't eat meat, **right**?", "고기 안 드시죠?"]],
+    exam: "시험에는 꼬리 모양을 맞추는 문제가 나오니 배운 규칙도 익혀 두세요.",
+    src: [
+      { t: "Tottie & Hoffmann, 영국·미국 꼬리질문 비교 연구", u: "https://lancaster.ac.uk/fass/projects/corpus/ZJU/xpapers/Tottie_tag_question.pdf" },
+      { t: "밤베르크대, right와 isn't it 비교", u: "https://www.uni-bamberg.de/fileadmin/eng-ling/fs/Chapter_9/642Resultsandconclusions.html" }
+    ],
+    checked: "2026-12-25"
+  }],
+  1051: [{
+    at: "전할 때 시제 한 칸 뒤로",
+    book: "남의 말은 She said (that) …, 시제를 한 칸 뒤로 옮겨 전한다.",
+    title: "친구끼리는 She was like, \"…\"로 전해요",
+    body: "편한 대화에서는 be like 뒤에 그때의 말이나 느낌을 대사처럼 붙이는 일이 많아요. 대사처럼 말하니 그 안의 시제는 옮기지 않아요. 꼭 그 말을 그대로 했다는 뜻은 아니에요. said 뒤에서는 배운 대로 시제를 옮기세요.",
+    ex: [["She **was like**, \"No way!\"", "걔가 \"말도 안 돼!\" 이러는 거야."], ["I **was like**, \"Are you serious?\"", "내가 \"진심이야?\" 그랬지."]],
+    exam: "글과 시험, 격식 있는 자리에서는 said나 told를 쓰세요.",
+    src: [
+      { t: "PBS, Do You Speak American?", u: "https://www.pbs.org/speak/words/sezwho/like/" },
+      { t: "Grammarphobia, She's like", u: "https://grammarphobia.com/blog/2011/03/be-like.html" }
+    ],
+    checked: "2026-12-25"
+  }],
+  1063: [{
+    at: "~와 나: 예의 순서",
+    book: "주어일 때는 Jun and I. Me and Jun은 틀리다.",
+    title: "편한 대화에서는 Me and Jun도 자주 들려요",
+    body: "미국인도 편하게 말할 때는 주어 자리에 Me and Jun …을 자주 써요. 들으면 알아듣되, 직접 말할 때는 Jun and I가 안전해요. 목적어 자리는 그대로 Jun and me예요.",
+    ex: [["**Me and Jun** are getting lunch.", "나랑 준이랑 점심 먹으러 가. (편한 대화)"], ["**Jun and I** are getting lunch.", "준이랑 나랑 점심 먹으러 가. (주어 자리라면 언제나)"]],
+    exam: "글과 시험에서는 주어 자리에 me가 아니라 I를 쓰세요. (Jun and I)",
+    src: [
+      { t: "VOA Learning English, Me and My Friends", u: "https://learningenglish.voanews.com/a/are-me-and-my-friends-breaking-grammar-rules-/5809299.html" }
+    ],
+    checked: "2026-12-25"
+  }],
   1080: [{
     at: "everybody = 단수 동사",
     book: "everybody, everyone 뒤에는 단수 동사를 쓴다.",
@@ -41,5 +91,18 @@ window.USAGE_NOTES = {
       { t: "APA 글쓰기 지침 7판", u: "https://apastyle.apa.org/style-grammar-guidelines/grammar/singular-they" }
     ],
     checked: "2026-12-24"
+  }],
+  // 격식 글에서 -ly를 붙이라는 근거: Merriam-Webster Learner's 'Safe, Safely, and Flat Adverbs' (dev-ld.m-w.com/qa/Safe-Safely-and-Flat-Adverbs-ly, 개발용 주소라 화면에는 안 넣음)
+  1087: [{
+    at: "-ly가 없는 부사",
+    book: "동사를 꾸밀 때는 -ly를 붙인다. fast, hard, late, early는 예외.",
+    title: "Drive safe!도 맞는 말이에요",
+    body: "safe, slow는 -ly 없이도 부사로 써요. 헤어질 때 Drive safe!라고 인사하기도 해요. 모든 형용사가 되는 것은 아니니, 자주 쓰는 표현만 통째로 익히세요.",
+    ex: [["**Drive safe**!", "운전 조심해!"], ["Go **slow**. The roads are icy.", "천천히 가. 길이 얼었어."]],
+    exam: "격식 있는 글과 시험에서는 safe, slow 대신 safely, slowly를 쓰세요. fast, hard는 배운 대로 그대로예요.",
+    src: [
+      { t: "Merriam-Webster, drive safe와 drive safely", u: "https://www.merriam-webster.com/grammar/drive-safe-or-safely" }
+    ],
+    checked: "2026-12-25"
   }]
 };
