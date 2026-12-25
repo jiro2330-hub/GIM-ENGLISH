@@ -169,14 +169,70 @@ window.USAGE_NOTES = {
       { t: "Merriam-Webster, drive safe와 drive safely", u: "https://www.merriam-webster.com/grammar/drive-safe-or-safely" }
     ],
     checked: "2026-12-25"
+  }],
+  // 고급
+  2046: [{
+    at: "the + 형용사 = ~한 사람들",
+    book: "the elderly, the homeless처럼 the + 형용사로 '~한 사람들'을 말한다.",
+    title: "요즘 글에서는 the elderly 대신 older adults를 권해요",
+    body: "the + 형용사는 문법으로는 맞아요. 다만 the elderly, the homeless, the poor는 사람을 한 무리로 뭉뚱그리는 느낌을 줄 수 있어서, 미국의 여러 글쓰기 지침은 older adults, people without homes 같은 말을 권해요. the rich나 the French까지 피하라는 뜻은 아니에요.",
+    ex: [["This program helps **older adults** in our city.", "이 프로그램은 우리 시의 어르신들을 도와요."], ["The city opened a shelter for **people without homes**.", "시가 노숙인을 위한 쉼터를 열었어요."]],
+    exam: "이 과 문제와 시험에서는 배운 대로 the elderly, the homeless를 쓰세요.",
+    src: [
+      { t: "APA 글쓰기 지침, 나이", u: "https://apastyle.apa.org/style-grammar-guidelines/bias-free-language/age" },
+      { t: "APA 글쓰기 지침, 사회경제적 지위", u: "https://apastyle.apa.org/style-grammar-guidelines/bias-free-language/socioeconomic-status" },
+      { t: "CJR, AP 스타일북 2020년 개정", u: "https://www.cjr.org/language_corner/2020-ap-stylebook-changes.php" }
+    ],
+    checked: "2026-12-25"
+  }],
+  2052: [{
+    at: "fewer vs less",
+    book: "셀 수 있으면 fewer. 10 items or less는 틀린 표지판이다.",
+    title: "10 items or less도 틀린 말이 아니에요",
+    body: "거리, 돈, 시간처럼 양으로 느껴지는 숫자에는 less than이 표준이에요. '~개 이하'도 or less를 많이 써요. 하지만 less people처럼 보통 복수명사 앞에 쓰는 less는 말할 때 들려도 글에서는 피하세요.",
+    ex: [["It's **less than** three miles from here.", "여기서 3마일도 안 돼요."], ["Write 250 words **or less**.", "250단어 이하로 쓰세요."]],
+    exam: "복수명사 바로 앞에서는 fewer를 고르세요. (fewer people, fewer cars) 10 items or ___도 시험에서는 교재대로 fewer가 안전해요. 거리·돈·시간의 less than은 시험과 글에서도 맞아요.",
+    src: [
+      { t: "Merriam-Webster, fewer와 less", u: "https://www.merriam-webster.com/grammar/fewer-vs-less" }
+    ],
+    checked: "2026-12-25"
+  }],
+  2054: [{
+    at: "the reason why / the time when 생략",
+    book: "The reason (why) is because …는 틀리고 The reason is that …이 맞다.",
+    title: "The reason is because …도 널리 써요",
+    body: "뜻이 겹친다고 틀렸다고 배우지만, Merriam-Webster 사전은 쓸 수 있는 말로 봐요. why까지 넣은 the reason why … is because …는 주로 편한 말에서 들려요.",
+    ex: [["**The reason** I called **is because** I need your help.", "전화한 이유는 네 도움이 필요해서야. (대화)"], ["**The reason** I called **is that** I need your help.", "전화드린 이유는 도움이 필요해서입니다. (글·시험)"]],
+    exam: "글과 시험에서는 The reason is that …이 안전해요. 이 과에서 is because에 ✗가 붙은 것도 이 기준이에요.",
+    src: [
+      { t: "Merriam-Webster, the reason is because", u: "https://merriam-webster.com/grammar/usage-of-reason-is-because-redundant" }
+    ],
+    checked: "2026-12-25"
+  }],
+  2078: [{
+    at: "감정 논평 부사 위치",
+    book: "hopefully는 다루지 않는다.",
+    title: "Hopefully도 문장 앞에 써요",
+    body: "hopefully는 원래 '희망에 차서'라는 뜻이지만, '~하면 좋겠다'는 뜻으로 문장 앞에도 많이 써요. 틀렸다고 보는 사람들이 있었지만, 많은 미국 언론이 따르는 AP 스타일북도 2012년에 받아들였어요.",
+    ex: [["**Hopefully**, the rain will stop soon.", "비가 곧 그치면 좋겠어요."], ["**Hopefully**, we'll finish by Friday.", "금요일까지 끝낼 수 있으면 좋겠어요."]],
+    exam: "아직 싫어하는 사람도 있으니, 격식 있는 글에서는 I hope …나 We hope …로 쓰면 무난해요.",
+    src: [
+      { t: "Merriam-Webster, hopefully", u: "https://www.merriam-webster.com/grammar/yes-you-can-use-hopefully-to-mean-i-hope" }
+    ],
+    checked: "2026-12-25"
   }]
 };
 
-// 기초 메모를 같은 내용의 중급 과에도 보여 줌: [중급 유닛, 기초 유닛, 붙일 설명 제목, 바꿀 내용]
+// 같은 내용을 다루는 다른 과에도 보여 줌: [보여 줄 유닛, 가져올 유닛, 붙일 설명 제목, 바꿀 내용]
 [
   [4, 1008, "상태동사는 현재형", { title: "I'm loving …은 말할 때 쓰기도 해요" }],
   [47, 1051, "시제를 한 칸 뒤로", { body: "편한 대화에서는 be like 뒤에 그때의 말이나 느낌을 대사처럼 붙이는 일이 많아요. 대사처럼 말하니 그 안의 시제는 옮기지 않아요. 꼭 그 말을 그대로 했다는 뜻은 아니에요. said로 전할 때는 이 과에서 배운 시제 규칙을 따르세요." }],
   [52, 1042, "기본: 반대로 붙이기", { body: "isn't it?, don't you? 같은 꼬리질문은 미국에서도 쓰지만, 영국보다는 훨씬 덜 써요. 확인만 할 때는 문장 끝에 right?를 붙이면 돼요. 앞이 긍정이든 부정이든 모양이 같아서 쉬워요. Let's …나 부탁하는 문장에는 쓰지 않아요." }],
-  [91, 1080, "every: 빠짐없이 전부", { title: "every …를 다시 가리킬 때는 their", ex: [["Every student has **their** own locker.", "학생마다 자기 사물함이 있어."], ["Everyone brought **their** own lunch.", "다들 자기 점심을 싸 왔어."]] }],
-  [100, 1087, "동사를 꾸밀 땐 부사", { exam: "이 과 문제와 시험, 격식 있는 글에서는 safely, slowly를 쓰세요. careful, quiet 같은 말은 말할 때도 carefully, quietly로 쓰세요." }]
+  [91, 1080, "every: 빠짐없이 전부", { title: "every + 사람을 다시 가리킬 때는 their", ex: [["Every student has **their** own locker.", "학생마다 자기 사물함이 있어."], ["Everyone brought **their** own lunch.", "다들 자기 점심을 싸 왔어."]] }],
+  [100, 1087, "동사를 꾸밀 땐 부사", { exam: "이 과 문제와 시험, 격식 있는 글에서는 safely, slowly를 쓰세요. careful, quiet 같은 말은 말할 때도 carefully, quietly로 쓰세요." }],
+  [76, 2046, "the + 형용사, the + 국적"],
+  [2032, 47, "회의 요약", { body: "편한 대화에서는 be like 뒤에 그때의 말이나 느낌을 대사처럼 붙이는 일이 많아요. 꼭 그 말을 그대로 했다는 뜻은 아니에요. 회의 내용을 전할 때는 이 과에서 배운 said, pointed out 같은 동사를 쓰세요." }],
+  [2042, 79, "What 주어 강조", { body: "news는 늘 단수지만, data는 원래 복수형이에요. 그래도 요즘 글에서는 대부분 information처럼 단수로 써요. 과학 논문이나 전문 보고서, 일부 격식 있는 글에서는 복수로 써요. 컴퓨터 분야에서는 보통 단수예요." }],
+  [2051, 91, "every vs each 뉘앙스", { body: "동사는 배운 대로 단수(is, has)예요. every student, each student처럼 사람을 다시 가리킬 때는 their를 쓰면 돼요. 물건은 each apartment … its own처럼 its예요. 예전에는 his or her를 권했지만 좋아하지 않는 사람이 많아요." }],
+  [2098, 2054, "The reason / The place / The person + is", { exam: "글과 시험에서는 The reason is that …이 안전해요. 이 과에서 is because에 ✗가 붙은 것도 이 기준이에요. The reason I called is to apologize처럼 is to + 동사도 맞아요." }]
 ].forEach(([n, from, at, more]) => { window.USAGE_NOTES[n] = [{ ...window.USAGE_NOTES[from][0], at, ...more }]; });
